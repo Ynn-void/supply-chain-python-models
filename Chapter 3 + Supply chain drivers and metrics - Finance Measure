@@ -38,4 +38,36 @@ def financial_demo():
               f"PPET={ppet(d):.2f}  C2C={c2c(d):.2f} wks")
 
 print(financial_demo())
+
+
+#1. Facilities
+#-----------------------------------------------------------
+
+
+def utilization(produced, capacity):    return produced/capacity
+def flow_efficiency(theorical_time, actual_time): return theorical_time/actual_time
+def unit_cost(total_cost, units):   return total_cost/units
+
+
+def facilities_demo():
+    print("\n=== 1. Faciliteis =====")
+    plants = {
+        "Dedicated (efficient)": dict(capacity=1000, produced=950, theorical_time=4, actual_time=5, cost=38_000),
+        "Flexible (responsive)": dict(capacity=1000, produced=700, theorical_time=4, actual_time=9, cost=35_000),
+    }
+
+    for name, p in plants.items():
+         print(f"{name}: utilization = {utilization(p['produced'], p['capacity']):.0%}"
+               f"flow efficiency= {flow_efficiency (p['theorical_time'], p['actual_time']):.0%}"
+               f"unit_cost = {unit_cost (p['cost'], p['produced']):.2f}"  )
+
+
+print(facilities_demo())
+
+
+
+
+
+
+
      
