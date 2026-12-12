@@ -22,7 +22,6 @@ Python functions to calculate key financial indicators of a supply chain, such a
 - [e.g., Inventory turnover]
 - [e.g., Cash flow]
 
-*(Keep only the ones your code actually calculates.)*
 
 ## Tech Stack
 - Python 3
