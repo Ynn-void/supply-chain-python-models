@@ -12,8 +12,8 @@ To practice turning supply chain theory into working code, so that operational m
 | Topic | Status |
 |---|---|
 | Supply chain drivers & metrics: **Financial measures** | Done |
-| Supply chain drivers & metrics: **Facilities metrics** | Coming soon |
-| [Other drivers: inventory, transportation, information...] | Planned |
+| Supply chain drivers & metrics: **Facilities metrics** | Done |
+| [Other drivers: inventory, transportation, information...] | Done |
 
 ### Financial measures
 Python functions to calculate key financial indicators of a supply chain, such as:
